@@ -88,12 +88,14 @@ function MessageList({
   creator,
   onItem,
   onRead,
+  onReachCommonEnd,
   whatsapp = false, extraCount = 0,
 }: {
   items: Item[];
   creator: boolean;
   onItem: (i: Item) => void;
   onRead: (id: string) => void;
+  onReachCommonEnd?: (atEnd: boolean) => void;
   whatsapp?: boolean; extraCount?: number;
 }) {
   const historyItems = whatsapp ? items.filter((i) => i.folder === "历史记录") : [];
@@ -109,6 +111,7 @@ const historyReturnedRef = useRef(false); const historyTimerRef = useRef<number 
 useEffect(() => { if (!whatsapp || creator || visibleCount <= 0) return; const item = liveItems[visibleCount - 1]; if (item && !readTriggeredRef.current.has(item.id)) { readTriggeredRef.current.add(item.id); onRead(item.id); } }, [whatsapp, creator, visibleCount, liveItems, onRead]);
 useEffect(() => { if (!whatsapp || creator) return; const el = containerRef.current; if (el && (visibleCount <= 2 || justClickedRef.current || el.scrollHeight - el.scrollTop - el.clientHeight < 120)) el.scrollTop = el.scrollHeight; justClickedRef.current = false; }, [whatsapp, creator, visibleCount]); useEffect(() => { if (whatsapp && !creator && extraCount > 0) { setVisibleCount(liveItems.length); requestAnimationFrame(() => { const el = containerRef.current; if (el) el.scrollTop = el.scrollHeight; }); } }, [whatsapp, creator, extraCount, liveItems.length]);
 useEffect(() => { if (whatsapp && !creator && hasBranch && !prevHasBranchRef.current) { prevHasBranchRef.current = true; justClickedRef.current = true; setVisibleCount((prev) => (prev < liveItems.length ? prev + 1 : prev)); } }, [whatsapp, creator, hasBranch, liveItems.length]);
+useEffect(() => { if (!whatsapp || creator || !onReachCommonEnd) return; const lastShown = liveItems[visibleCount - 1]; onReachCommonEnd(visibleCount >= liveItems.length && lastShown?.id === "msg-sami-p2-95"); }, [whatsapp, creator, visibleCount, liveItems, onReachCommonEnd]);
 useEffect(() => { if (!whatsapp || creator) return; const handler = () => { historyReturnedRef.current = false; containerRef.current?.scrollTo({ top: 0, behavior: "smooth" }); }; window.addEventListener("fp-scroll-history-top", handler); return () => window.removeEventListener("fp-scroll-history-top", handler); }, [whatsapp, creator]); const displayed = whatsapp ? [...historyItems, ...liveItems.slice(0, creator ? liveItems.length : visibleCount)] : items;
   return (
     <div ref={whatsapp ? containerRef : undefined} className={`skin-messages ${whatsapp ? "wa-wallpaper" : ""}`} onClick={() => { if (whatsapp && !creator && visibleCount < liveItems.length) { justClickedRef.current = true; setVisibleCount((prev) => (prev < liveItems.length ? prev + 1 : prev)); } }} onScroll={(e) => { if (!whatsapp || creator || historyItems.length === 0 || historyReturnedRef.current) return; const el = e.currentTarget; if (el.scrollTop <= 32) { if (historyTimerRef.current === null) { historyTimerRef.current = window.setTimeout(() => { historyTimerRef.current = null; historyReturnedRef.current = true; el.scrollTo({ top: el.scrollHeight, behavior: "smooth" }); }, 1000); } } else if (historyTimerRef.current !== null) { window.clearTimeout(historyTimerRef.current); historyTimerRef.current = null; } }}>
@@ -499,10 +502,17 @@ export function WhatsAppSkin(p: SkinProps) {
   const [tab, setTab] = useState("聊天"),
     [query, setQuery] = useState(""),
     [filter, setFilter] = useState("全部"); const [extraMsgs, setExtraMsgs] = useState<Record<string, Item[]>>({}); const [draft, setDraft] = useState(""); const replyIdxRef = useRef(0);
-  const [readyForBranch, setReadyForBranch] = useState(false);
-  const samiMsgs = p.items.filter((i) => i.title === "Sami");
-  const hasBranchUnlocked = samiMsgs.some((i) => i.id.startsWith("msg-sami-he-") || i.id.startsWith("msg-sami-be-"));
-  const showBranchChoices = !p.creator && p.thread === "Sami" && readyForBranch && !hasBranchUnlocked;
+  const [branch, setBranch] = useSkinState<string>(p, "samiBranch", "");
+  const [atCommonEnd, setAtCommonEnd] = useState(false);
+  const threadRawItems = p.items.filter((i) => i.title === p.thread);
+  const threadFilteredItems = p.thread === "Sami"
+    ? threadRawItems.filter((i) => {
+        if (i.id.startsWith("msg-sami-he-")) return branch === "he";
+        if (i.id.startsWith("msg-sami-be-")) return branch === "be";
+        return true;
+      })
+    : threadRawItems;
+  const showBranchChoices = !p.creator && p.thread === "Sami" && !branch && atCommonEnd;
   const tabs = [
     { label: "动态", icon: Compass },
     { label: "通话", icon: Phone },
@@ -562,34 +572,33 @@ export function WhatsAppSkin(p: SkinProps) {
             <Phone size={17} />
           </div>
           <MessageList
-            items={[...p.items.filter((i) => i.title === p.thread), ...(extraMsgs[p.thread] ?? [])]}
+            items={[...threadFilteredItems, ...(extraMsgs[p.thread] ?? [])]}
             creator={p.creator}
             onItem={p.onItem}
-            onRead={(id) => {
-              if (id === "msg-sami-p2-95") setReadyForBranch(true);
-              p.onRead(id);
-            }}
+            onRead={p.onRead}
+            onReachCommonEnd={setAtCommonEnd}
             whatsapp extraCount={(extraMsgs[p.thread] ?? []).length}
           />
-          {showBranchChoices && (
+          {showBranchChoices ? (
             <div style={{ display: "flex", flexDirection: "column", gap: "8px", padding: "10px 12px", background: "#efeae2", borderTop: "1px solid rgba(0,0,0,0.08)" }}>
               <button
                 type="button"
-                onClick={() => p.onRead("msg-sami-he-1")}
-                style={{ padding: "10px 14px", borderRadius: "12px", border: "none", background: "#d9fdd3", color: "#111b21", fontSize: "13px", fontWeight: 500, textAlign: "left", cursor: "pointer", boxShadow: "0 1px 1px rgba(0,0,0,0.08)" }}
+                onClick={() => setBranch("he")}
+                style={{ padding: "11px 14px", borderRadius: "12px", border: "none", background: "#d9fdd3", color: "#111b21", fontSize: "13px", fontWeight: 500, textAlign: "left", cursor: "pointer", boxShadow: "0 1px 1px rgba(0,0,0,0.08)" }}
               >
                 “但是我知道答案了”（HE 线）
               </button>
               <button
                 type="button"
-                onClick={() => p.onRead("msg-sami-be-1")}
-                style={{ padding: "10px 14px", borderRadius: "12px", border: "none", background: "#ffffff", color: "#111b21", fontSize: "13px", fontWeight: 500, textAlign: "left", cursor: "pointer", boxShadow: "0 1px 1px rgba(0,0,0,0.08)" }}
+                onClick={() => setBranch("be")}
+                style={{ padding: "11px 14px", borderRadius: "12px", border: "none", background: "#ffffff", color: "#111b21", fontSize: "13px", fontWeight: 500, textAlign: "left", cursor: "pointer", boxShadow: "0 1px 1px rgba(0,0,0,0.08)" }}
               >
                 沉默，等待他的下一句话（BE 线）
               </button>
             </div>
+          ) : (
+            <Compose creator={p.creator} onAdd={p.onAdd} wa canSend={!p.creator && p.thread === "Sami" && !!branch} draft={draft} onDraft={setDraft} onSend={() => { const text = draft.trim(); if (!text) return; const now = new Date().toTimeString().slice(0, 5); const mk = (body: string, outgoing: boolean): Item => ({ id: `${Date.now()}-${Math.random()}`, title: "Sami", body, richText: "", meta: {}, time: now, sender: outgoing ? "我" : "Sami", avatar: "", kind: "text", media: "", hidden: false, unlock: "", password: "", folder: "", favorite: false, outgoing, read: true, likes: 0, comments: [] }); setExtraMsgs((prev) => ({ ...prev, Sami: [...(prev.Sami ?? []), mk(text, true)] })); setDraft(""); const replies = ["…你早干嘛去了", "那你现在想怎么样", "手机先拿回来再说吧", "行，我知道了"]; const reply = replies[replyIdxRef.current % replies.length]; replyIdxRef.current += 1; setTimeout(() => { setExtraMsgs((prev) => ({ ...prev, Sami: [...(prev.Sami ?? []), mk(reply, false)] })); }, 900); }} />
           )}
-          <Compose creator={p.creator} onAdd={p.onAdd} wa canSend={!p.creator && p.thread === "Sami" && hasBranchUnlocked} draft={draft} onDraft={setDraft} onSend={() => { const text = draft.trim(); if (!text) return; const now = new Date().toTimeString().slice(0, 5); const mk = (body: string, outgoing: boolean): Item => ({ id: `${Date.now()}-${Math.random()}`, title: "Sami", body, richText: "", meta: {}, time: now, sender: outgoing ? "我" : "Sami", avatar: "", kind: "text", media: "", hidden: false, unlock: "", password: "", folder: "", favorite: false, outgoing, read: true, likes: 0, comments: [] }); setExtraMsgs((prev) => ({ ...prev, Sami: [...(prev.Sami ?? []), mk(text, true)] })); setDraft(""); const replies = ["…你早干嘛去了", "那你现在想怎么样", "手机先拿回来再说吧", "行，我知道了"]; const reply = replies[replyIdxRef.current % replies.length]; replyIdxRef.current += 1; setTimeout(() => { setExtraMsgs((prev) => ({ ...prev, Sami: [...(prev.Sami ?? []), mk(reply, false)] })); }, 900); }} />
         </>
       ) : (
         <div className="skin-scroll">
