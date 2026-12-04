@@ -3,7 +3,7 @@
   "id": "walcott-nasri-pinned-chat",
   "title": "捡手机：Sami",
   "description": "沃尔科特和纳斯里曾经是情侣，十多年没有联系，但他的聊天框一直置顶。",
-  "revision": 18,
+  "revision": 19,
   "phone": {
     "owner": "Theo Walcott",
     "date": "2026-06-19",
@@ -4750,17 +4750,7 @@
           "type": "unlock",
           "key": "msg-sami-p2-95",
           "value": true
-        }
-      ]
-    },
-    {
-      "id": "ev-choose-he",
-      "label": "选择 HE 线：但是我知道答案了",
-      "type": "event",
-      "event": "read",
-      "target": "msg-sami-he-1",
-      "once": true,
-      "actions": [
+        },
         {
           "type": "unlock",
           "key": "msg-sami-he-1",
@@ -4785,32 +4775,7 @@
           "type": "unlock",
           "key": "msg-sami-he-5",
           "value": true
-        }
-      ]
-    },
-    {
-      "id": "ev-ending-he",
-      "label": "HE结局：开门",
-      "type": "ending",
-      "event": "read",
-      "target": "msg-sami-he-5",
-      "once": true,
-      "actions": [
-        {
-          "type": "ending",
-          "key": "",
-          "value": "HE 结局：我不想再浪费一个十年了，开门"
-        }
-      ]
-    },
-    {
-      "id": "ev-choose-be",
-      "label": "选择 BE 线：沉默等待",
-      "type": "event",
-      "event": "read",
-      "target": "msg-sami-be-1",
-      "once": true,
-      "actions": [
+        },
         {
           "type": "unlock",
           "key": "msg-sami-be-1",
@@ -4969,6 +4934,21 @@
       ]
     },
     {
+      "id": "ev-ending-he",
+      "label": "HE结局：开门",
+      "type": "ending",
+      "event": "read",
+      "target": "msg-sami-he-5",
+      "once": true,
+      "actions": [
+        {
+          "type": "ending",
+          "key": "",
+          "value": "HE 结局：我不想再浪费一个十年了，开门"
+        }
+      ]
+    },
+    {
       "id": "ev-ending-be",
       "label": "BE结局：算了吧",
       "type": "ending",
@@ -5050,10 +5030,6 @@
         {
           "event": "read",
           "target": "msg-sami-p2-95"
-        },
-        {
-          "event": "read",
-          "target": "msg-sami-he-1"
         },
         {
           "event": "read",
@@ -5209,7 +5185,38 @@
         "msg-sami-he-2",
         "msg-sami-he-3",
         "msg-sami-he-4",
-        "msg-sami-he-5"
+        "msg-sami-he-5",
+        "msg-sami-be-1",
+        "msg-sami-be-2",
+        "msg-sami-be-3",
+        "msg-sami-be-4",
+        "msg-sami-be-5",
+        "msg-sami-be-6",
+        "msg-sami-be-7",
+        "msg-sami-be-8",
+        "msg-sami-be-9",
+        "msg-sami-be-10",
+        "msg-sami-be-11",
+        "msg-sami-be-12",
+        "msg-sami-be-13",
+        "msg-sami-be-14",
+        "msg-sami-be-15",
+        "msg-sami-be-16",
+        "msg-sami-be-17",
+        "msg-sami-be-18",
+        "msg-sami-be-19",
+        "msg-sami-be-20",
+        "msg-sami-be-21",
+        "msg-sami-be-22",
+        "msg-sami-be-23",
+        "msg-sami-be-24",
+        "msg-sami-be-25",
+        "msg-sami-be-26",
+        "msg-sami-be-27",
+        "msg-sami-be-28",
+        "msg-sami-be-29",
+        "msg-sami-be-30",
+        "msg-sami-be-31"
       ]
     },
     {
@@ -5277,10 +5284,6 @@
         {
           "event": "read",
           "target": "msg-sami-p2-95"
-        },
-        {
-          "event": "read",
-          "target": "msg-sami-be-1"
         },
         {
           "event": "read",
@@ -5462,7 +5465,12 @@
         "msg-sami-be-28",
         "msg-sami-be-29",
         "msg-sami-be-30",
-        "msg-sami-be-31"
+        "msg-sami-be-31",
+        "msg-sami-he-1",
+        "msg-sami-he-2",
+        "msg-sami-he-3",
+        "msg-sami-he-4",
+        "msg-sami-he-5"
       ]
     }
   ]
