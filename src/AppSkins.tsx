@@ -586,14 +586,14 @@ export function WhatsAppSkin(p: SkinProps) {
                 onClick={() => setBranch("he")}
                 style={{ padding: "11px 14px", borderRadius: "12px", border: "none", background: "#d9fdd3", color: "#111b21", fontSize: "13px", fontWeight: 500, textAlign: "left", cursor: "pointer", boxShadow: "0 1px 1px rgba(0,0,0,0.08)" }}
               >
-                “但是我知道答案了”（HE 线）
+                “但是我知道答案了”
               </button>
               <button
                 type="button"
                 onClick={() => setBranch("be")}
                 style={{ padding: "11px 14px", borderRadius: "12px", border: "none", background: "#ffffff", color: "#111b21", fontSize: "13px", fontWeight: 500, textAlign: "left", cursor: "pointer", boxShadow: "0 1px 1px rgba(0,0,0,0.08)" }}
               >
-                沉默，等待他的下一句话（BE 线）
+                沉默，等待他的下一句话
               </button>
             </div>
           ) : (
