@@ -3,7 +3,7 @@
   "id": "walcott-nasri-pinned-chat",
   "title": "捡手机：Sami",
   "description": "沃尔科特和纳斯里曾经是情侣，十多年没有联系，但他的聊天框一直置顶。",
-  "revision": 17,
+  "revision": 18,
   "phone": {
     "owner": "Theo Walcott",
     "date": "2026-06-19",
@@ -1920,6 +1920,1171 @@
             "pinned": "true"
           },
           "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-54",
+          "title": "Sami",
+          "body": "这tm可能吗？",
+          "time": "2026-06-23 03:27",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-55",
+          "title": "Sami",
+          "body": "这么多年",
+          "time": "2026-06-23 03:27",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-56",
+          "title": "Sami",
+          "body": "你别幻想我对你还有什么感情了",
+          "time": "2026-06-23 03:30",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-57",
+          "title": "Sami",
+          "body": "爱过恨过",
+          "time": "2026-06-23 03:31",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-58",
+          "title": "Sami",
+          "body": "但是时间久了",
+          "time": "2026-06-23 03:40",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-59",
+          "title": "Sami",
+          "body": "一切都被磨平了",
+          "time": "2026-06-23 03:40",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-60",
+          "title": "Sami",
+          "body": "别和我说你不这么觉得",
+          "time": "2026-06-23 03:41",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-61",
+          "title": "Sami",
+          "body": "Sami...我经常会想如果再来一次，我一定会挽留你",
+          "time": "2026-06-23 03:56",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-62",
+          "title": "Sami",
+          "body": "现在讨论当年的事还有什么意义吗？",
+          "time": "2026-06-23 03:56",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-63",
+          "title": "Sami",
+          "body": "当初你在干什么？",
+          "time": "2026-06-23 03:56",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-64",
+          "title": "Sami",
+          "body": "我当时不知道那意味着我们会散",
+          "time": "2026-06-23 03:58",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-65",
+          "title": "Sami",
+          "body": "我不知道转会意味着什么",
+          "time": "2026-06-23 03:58",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-66",
+          "title": "Sami",
+          "body": "所以呢？",
+          "time": "2026-06-23 03:58",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-67",
+          "title": "Sami",
+          "body": "那时候挽留的话都没有说",
+          "time": "2026-06-23 03:59",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-68",
+          "title": "Sami",
+          "body": "只是说不会介入其他人转会的决定",
+          "time": "2026-06-23 03:59",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-69",
+          "title": "Sami",
+          "body": "别以为我不提就是没看到这个采访",
+          "time": "2026-06-23 04:44",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-70",
+          "title": "Sami",
+          "body": "Sami...我没想过离开你...",
+          "time": "2026-06-23 04:46",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-71",
+          "title": "Sami",
+          "body": "可是离开的是我吗？",
+          "time": "2026-06-23 06:44",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-72",
+          "title": "Sami",
+          "body": "是你啊",
+          "time": "2026-06-23 06:46",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-73",
+          "title": "Sami",
+          "body": "我不想我们的关系停滞着",
+          "time": "2026-06-23 06:47",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-74",
+          "title": "Sami",
+          "body": "当年我们只是在表面平和，不是吗？",
+          "time": "2026-06-23 06:49",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-75",
+          "title": "Sami",
+          "body": "你也感觉到了吧",
+          "time": "2026-06-23 06:49",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-76",
+          "title": "Sami",
+          "body": "已经走向分岔路了",
+          "time": "2026-06-23 21:32",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-77",
+          "title": "Sami",
+          "body": "那又怎样？我们那时候不开心吗",
+          "time": "2026-06-23 21:34",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-78",
+          "title": "Sami",
+          "body": "我们不能永远那样下去啊",
+          "time": "2026-06-24 02:55",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-79",
+          "title": "Sami",
+          "body": "Sami...",
+          "time": "2026-06-24 02:55",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-80",
+          "title": "Sami",
+          "body": "你去了别的国家踢球，我们还怎么见面？",
+          "time": "2026-06-24 02:56",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-81",
+          "title": "Sami",
+          "body": "退役了我们怎么办？",
+          "time": "2026-06-24 02:56",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-82",
+          "title": "Sami",
+          "body": "直接淡出大众视野",
+          "time": "2026-06-24 02:57",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-83",
+          "title": "Sami",
+          "body": "和足球世界不再有联系吗",
+          "time": "2026-06-24 02:57",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-84",
+          "title": "Sami",
+          "body": "那是足球啊",
+          "time": "2026-06-24 02:57",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-85",
+          "title": "Sami",
+          "body": "你多爱足球我知道",
+          "time": "2026-06-24 02:57",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-86",
+          "title": "Sami",
+          "body": "我们两个人在一起不就可以了吗",
+          "time": "2026-06-24 04:39",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-87",
+          "title": "Sami",
+          "body": "不懂你为什么说那么多",
+          "time": "2026-06-24 04:39",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-p2-88",
+          "title": "Sami",
+          "body": "你凡事都能直来直去我很喜欢",
+          "time": "2026-06-24 04:40",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-89",
+          "title": "Sami",
+          "body": "但是这样过不了一辈子啊",
+          "time": "2026-06-24 04:57",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-90",
+          "title": "Sami",
+          "body": "身边的人在变，事情也在变",
+          "time": "2026-06-24 09:28",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-91",
+          "title": "Sami",
+          "body": "你有新朋友，到新的地方去生活",
+          "time": "2026-06-24 09:29",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-92",
+          "title": "Sami",
+          "body": "你还需要我吗？",
+          "time": "2026-06-24 09:29",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-93",
+          "title": "Sami",
+          "body": "Sami...",
+          "time": "2026-06-24 09:30",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-94",
+          "title": "Sami",
+          "body": "你也知道答案吧...",
+          "time": "2026-06-24 18:44",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-p2-95",
+          "title": "Sami",
+          "body": "...",
+          "time": "2026-06-24 18:44",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true"
+          }
+        },
+        {
+          "id": "msg-sami-he-1",
+          "title": "Sami",
+          "body": "但是我知道答案了",
+          "time": "2026-06-24 18:44",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "he"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-he-2",
+          "title": "Sami",
+          "body": "再给我一次机会吧",
+          "time": "2026-06-24 18:44",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "he"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-he-3",
+          "title": "Sami",
+          "body": "我不想再浪费一个十年了",
+          "time": "2026-06-24 18:44",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "he"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-he-4",
+          "title": "Sami",
+          "body": "再也不会放开你的手",
+          "time": "2026-06-24 18:44",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "he"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-he-5",
+          "title": "Sami",
+          "body": "开门",
+          "time": "2026-06-25 02:14",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "he"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-be-1",
+          "title": "Sami",
+          "body": "是吗",
+          "time": "2026-06-25 02:25",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-2",
+          "title": "Sami",
+          "body": "那我现在更不需要你了",
+          "time": "2026-06-25 02:26",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-3",
+          "title": "Sami",
+          "body": "Sami...我还想...",
+          "time": "2026-06-25 02:26",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-be-4",
+          "title": "Sami",
+          "body": "什么？",
+          "time": "2026-06-25 02:27",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-5",
+          "title": "Sami",
+          "body": "有话就说清楚",
+          "time": "2026-06-25 02:31",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-6",
+          "title": "Sami",
+          "body": "和你再来一次...",
+          "time": "2026-06-25 02:32",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-be-7",
+          "title": "Sami",
+          "body": "Theo，你到底是爱我还只是一种执念？",
+          "time": "2026-06-25 02:32",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-8",
+          "title": "Sami",
+          "body": "你有没有想过这个问题",
+          "time": "2026-06-25 02:32",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-9",
+          "title": "Sami",
+          "body": "你不是会回望过去而后悔的人",
+          "time": "2026-06-25 02:33",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-10",
+          "title": "Sami",
+          "body": "你知道我也不是",
+          "time": "2026-06-25 02:33",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-11",
+          "title": "Sami",
+          "body": "你只是觉得心里有个梗吧",
+          "time": "2026-06-25 02:33",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-12",
+          "title": "Sami",
+          "body": "想做些什么让自己舒服",
+          "time": "2026-06-25 02:33",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-13",
+          "title": "Sami",
+          "body": "你真的很自私",
+          "time": "2026-06-25 03:34",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-14",
+          "title": "Sami",
+          "body": "我知道",
+          "time": "2026-06-25 07:01",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-be-15",
+          "title": "Sami",
+          "body": "我顾着自己选择和你断开",
+          "time": "2026-06-25 07:01",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-be-16",
+          "title": "Sami",
+          "body": "现在要求你做什么都很过分",
+          "time": "2026-06-25 07:01",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-be-17",
+          "title": "Sami",
+          "body": "如果我说让你原谅我，你还会再给我一次机会吗？",
+          "time": "2026-06-25 07:02",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-be-18",
+          "title": "Sami",
+          "body": "我不怨你",
+          "time": "2026-06-25 07:03",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-19",
+          "title": "Sami",
+          "body": "只是，你逃避了这么多年",
+          "time": "2026-06-25 07:04",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-20",
+          "title": "Sami",
+          "body": "你真的相信你能坚持到底吗",
+          "time": "2026-06-25 07:04",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-21",
+          "title": "Sami",
+          "body": "那些你说的问题还是没有解决",
+          "time": "2026-06-25 07:05",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-22",
+          "title": "Sami",
+          "body": "再来一次会有区别吗？",
+          "time": "2026-06-25 07:05",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-23",
+          "title": "Sami",
+          "body": "既然没有走到最后的决心",
+          "time": "2026-06-25 08:46",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-24",
+          "title": "Sami",
+          "body": "就别再说了",
+          "time": "2026-06-25 08:46",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-25",
+          "title": "Sami",
+          "body": "这十年 你有真正正视过我们的感情吗",
+          "time": "2026-06-25 08:47",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-26",
+          "title": "Sami",
+          "body": "Sami...难道我们真的到了说再也不见的地步了吗...",
+          "time": "2026-06-25 08:50",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-be-27",
+          "title": "Sami",
+          "body": "即使再见面...还有意义吗...",
+          "time": "2026-06-25 08:51",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-28",
+          "title": "Sami",
+          "body": "那我还能再联系你吗？",
+          "time": "2026-06-25 08:51",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          },
+          "outgoing": true
+        },
+        {
+          "id": "msg-sami-be-29",
+          "title": "Sami",
+          "body": "我们之间还有什么好说的吗",
+          "time": "2026-06-25 08:51",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-30",
+          "title": "Sami",
+          "body": "算了吧",
+          "time": "2026-06-25 08:51",
+          "sender": "Sami",
+          "senderId": "contact-sami",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          }
+        },
+        {
+          "id": "msg-sami-be-31",
+          "title": "Sami",
+          "body": "Sami...我不想这样...",
+          "time": "2026-06-25 08:52",
+          "sender": "Theo Walcott",
+          "senderId": "owner",
+          "kind": "text",
+          "hidden": true,
+          "read": true,
+          "meta": {
+            "pinned": "true",
+            "branch": "be"
+          },
+          "outgoing": true
         }
       ]
     },
@@ -3090,7 +4255,7 @@
     },
     {
       "id": "ev-reboot-and-part2",
-      "label": "读完 Don Walcott 短信后关机重启并开启第二段对话",
+      "label": "读完 Don Walcott 短信后关机重启并开启第二段通用线对话",
       "type": "event",
       "event": "read",
       "target": "msg-don-12",
@@ -3375,36 +4540,453 @@
           "type": "unlock",
           "key": "msg-sami-p2-53",
           "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-54",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-55",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-56",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-57",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-58",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-59",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-60",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-61",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-62",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-63",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-64",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-65",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-66",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-67",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-68",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-69",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-70",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-71",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-72",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-73",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-74",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-75",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-76",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-77",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-78",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-79",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-80",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-81",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-82",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-83",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-84",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-85",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-86",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-87",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-88",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-89",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-90",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-91",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-92",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-93",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-94",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-p2-95",
+          "value": true
         }
       ]
     },
     {
-      "id": "ev-ending-part2",
-      "label": "后半部分对话结束",
+      "id": "ev-choose-he",
+      "label": "选择 HE 线：但是我知道答案了",
       "type": "event",
       "event": "finish",
-      "target": "chapter2",
+      "target": "choose-he",
       "once": true,
-      "next": [
-        "ev-ending-final"
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "msg-sami-he-1",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-he-2",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-he-3",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-he-4",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-he-5",
+          "value": true
+        }
       ]
     },
     {
-      "id": "ev-ending-final",
-      "label": "只属于…我的…",
+      "id": "ev-ending-he",
+      "label": "HE结局：开门",
       "type": "ending",
+      "event": "read",
+      "target": "msg-sami-he-5",
+      "once": true,
       "actions": [
         {
           "type": "ending",
           "key": "",
-          "value": "完结：我想让你属于我，只属于…我的…"
+          "value": "HE 结局：我不想再浪费一个十年了，开门"
+        }
+      ]
+    },
+    {
+      "id": "ev-choose-be",
+      "label": "选择 BE 线：沉默等待",
+      "type": "event",
+      "event": "finish",
+      "target": "choose-be",
+      "once": true,
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-1",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-2",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-3",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-4",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-5",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-6",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-7",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-8",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-9",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-10",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-11",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-12",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-13",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-14",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-15",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-16",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-17",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-18",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-19",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-20",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-21",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-22",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-23",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-24",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-25",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-26",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-27",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-28",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-29",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-30",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "msg-sami-be-31",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "ev-ending-be",
+      "label": "BE结局：算了吧",
+      "type": "ending",
+      "event": "read",
+      "target": "msg-sami-be-31",
+      "once": true,
+      "actions": [
+        {
+          "type": "ending",
+          "key": "",
+          "value": "BE 结局：我们之间还有什么好说的吗，算了吧"
         }
       ]
     }
   ],
   "tests": [
     {
-      "name": "完整主线：探索全部App与加密内容 -> Don短信 -> 重启进入第二段Sami对话",
+      "name": "HE 结局路线：通用线 -> 选择不再放手 -> 开门",
       "steps": [
         {
           "event": "read",
@@ -3467,14 +5049,18 @@
         },
         {
           "event": "read",
-          "target": "msg-sami-p2-53"
+          "target": "msg-sami-p2-95"
         },
         {
           "event": "finish",
-          "target": "chapter2"
+          "target": "choose-he"
+        },
+        {
+          "event": "read",
+          "target": "msg-sami-he-5"
         }
       ],
-      "ending": "完结：我想让你属于我，只属于…我的…",
+      "ending": "HE 结局：我不想再浪费一个十年了，开门",
       "expectUnlocked": [
         "hist-sami-1",
         "hist-sami-2",
@@ -3576,7 +5162,307 @@
         "msg-sami-p2-50",
         "msg-sami-p2-51",
         "msg-sami-p2-52",
-        "msg-sami-p2-53"
+        "msg-sami-p2-53",
+        "msg-sami-p2-54",
+        "msg-sami-p2-55",
+        "msg-sami-p2-56",
+        "msg-sami-p2-57",
+        "msg-sami-p2-58",
+        "msg-sami-p2-59",
+        "msg-sami-p2-60",
+        "msg-sami-p2-61",
+        "msg-sami-p2-62",
+        "msg-sami-p2-63",
+        "msg-sami-p2-64",
+        "msg-sami-p2-65",
+        "msg-sami-p2-66",
+        "msg-sami-p2-67",
+        "msg-sami-p2-68",
+        "msg-sami-p2-69",
+        "msg-sami-p2-70",
+        "msg-sami-p2-71",
+        "msg-sami-p2-72",
+        "msg-sami-p2-73",
+        "msg-sami-p2-74",
+        "msg-sami-p2-75",
+        "msg-sami-p2-76",
+        "msg-sami-p2-77",
+        "msg-sami-p2-78",
+        "msg-sami-p2-79",
+        "msg-sami-p2-80",
+        "msg-sami-p2-81",
+        "msg-sami-p2-82",
+        "msg-sami-p2-83",
+        "msg-sami-p2-84",
+        "msg-sami-p2-85",
+        "msg-sami-p2-86",
+        "msg-sami-p2-87",
+        "msg-sami-p2-88",
+        "msg-sami-p2-89",
+        "msg-sami-p2-90",
+        "msg-sami-p2-91",
+        "msg-sami-p2-92",
+        "msg-sami-p2-93",
+        "msg-sami-p2-94",
+        "msg-sami-p2-95",
+        "msg-sami-he-1",
+        "msg-sami-he-2",
+        "msg-sami-he-3",
+        "msg-sami-he-4",
+        "msg-sami-he-5"
+      ]
+    },
+    {
+      "name": "BE 结局路线：通用线 -> 沉默 -> 算了吧",
+      "steps": [
+        {
+          "event": "read",
+          "target": "msg-sami-12"
+        },
+        {
+          "event": "read",
+          "target": "msg-sami-43"
+        },
+        {
+          "event": "openApp",
+          "target": "phone"
+        },
+        {
+          "event": "openApp",
+          "target": "messages"
+        },
+        {
+          "event": "openApp",
+          "target": "contacts"
+        },
+        {
+          "event": "openApp",
+          "target": "photos"
+        },
+        {
+          "event": "openApp",
+          "target": "notes"
+        },
+        {
+          "event": "openApp",
+          "target": "music"
+        },
+        {
+          "event": "openApp",
+          "target": "instagram"
+        },
+        {
+          "event": "openApp",
+          "target": "safari"
+        },
+        {
+          "event": "read",
+          "target": "note-draft-pinned",
+          "password": "0814"
+        },
+        {
+          "event": "read",
+          "target": "note-unforgettable",
+          "password": "0814"
+        },
+        {
+          "event": "read",
+          "target": "photo-nasri-1",
+          "password": "0814"
+        },
+        {
+          "event": "read",
+          "target": "msg-don-12"
+        },
+        {
+          "event": "read",
+          "target": "msg-sami-p2-95"
+        },
+        {
+          "event": "finish",
+          "target": "choose-be"
+        },
+        {
+          "event": "read",
+          "target": "msg-sami-be-31"
+        }
+      ],
+      "ending": "BE 结局：我们之间还有什么好说的吗，算了吧",
+      "expectUnlocked": [
+        "hist-sami-1",
+        "hist-sami-2",
+        "hist-sami-3",
+        "hist-sami-4",
+        "hist-sami-5",
+        "hist-sami-6",
+        "hist-sami-7",
+        "hist-sami-8",
+        "hist-sami-9",
+        "hist-sami-10",
+        "hist-sami-11",
+        "hist-sami-12",
+        "hist-sami-13",
+        "hist-sami-14",
+        "hist-sami-15",
+        "hist-sami-16",
+        "hist-sami-17",
+        "hist-sami-18",
+        "hist-sami-19",
+        "hist-sami-20",
+        "hist-sami-21",
+        "hist-sami-22",
+        "hist-sami-23",
+        "hist-sami-24",
+        "hist-sami-25",
+        "hist-sami-26",
+        "hist-sami-27",
+        "hist-sami-28",
+        "photo-nasri-1",
+        "photo-nasri-2",
+        "photo-nasri-3",
+        "photo-nasri-4",
+        "photo-nasri-5",
+        "photo-nasri-6",
+        "note-draft-pinned",
+        "note-unforgettable",
+        "msg-don-1",
+        "msg-don-2",
+        "msg-don-3",
+        "msg-don-4",
+        "msg-don-5",
+        "msg-don-6",
+        "msg-don-7",
+        "msg-don-8",
+        "msg-don-9",
+        "msg-don-10",
+        "msg-don-11",
+        "msg-don-12",
+        "msg-sami-p2-1",
+        "msg-sami-p2-2",
+        "msg-sami-p2-3",
+        "msg-sami-p2-4",
+        "msg-sami-p2-5",
+        "msg-sami-p2-6",
+        "msg-sami-p2-7",
+        "msg-sami-p2-8",
+        "msg-sami-p2-9",
+        "msg-sami-p2-10",
+        "msg-sami-p2-11",
+        "msg-sami-p2-12",
+        "msg-sami-p2-13",
+        "msg-sami-p2-14",
+        "msg-sami-p2-15",
+        "msg-sami-p2-16",
+        "msg-sami-p2-17",
+        "msg-sami-p2-18",
+        "msg-sami-p2-19",
+        "msg-sami-p2-20",
+        "msg-sami-p2-21",
+        "msg-sami-p2-22",
+        "msg-sami-p2-23",
+        "msg-sami-p2-24",
+        "msg-sami-p2-25",
+        "msg-sami-p2-26",
+        "msg-sami-p2-27",
+        "msg-sami-p2-28",
+        "msg-sami-p2-29",
+        "msg-sami-p2-30",
+        "msg-sami-p2-31",
+        "msg-sami-p2-32",
+        "msg-sami-p2-33",
+        "msg-sami-p2-34",
+        "msg-sami-p2-35",
+        "msg-sami-p2-36",
+        "msg-sami-p2-37",
+        "msg-sami-p2-38",
+        "msg-sami-p2-39",
+        "msg-sami-p2-40",
+        "msg-sami-p2-41",
+        "msg-sami-p2-42",
+        "msg-sami-p2-43",
+        "msg-sami-p2-44",
+        "msg-sami-p2-45",
+        "msg-sami-p2-46",
+        "msg-sami-p2-47",
+        "msg-sami-p2-48",
+        "msg-sami-p2-49",
+        "msg-sami-p2-50",
+        "msg-sami-p2-51",
+        "msg-sami-p2-52",
+        "msg-sami-p2-53",
+        "msg-sami-p2-54",
+        "msg-sami-p2-55",
+        "msg-sami-p2-56",
+        "msg-sami-p2-57",
+        "msg-sami-p2-58",
+        "msg-sami-p2-59",
+        "msg-sami-p2-60",
+        "msg-sami-p2-61",
+        "msg-sami-p2-62",
+        "msg-sami-p2-63",
+        "msg-sami-p2-64",
+        "msg-sami-p2-65",
+        "msg-sami-p2-66",
+        "msg-sami-p2-67",
+        "msg-sami-p2-68",
+        "msg-sami-p2-69",
+        "msg-sami-p2-70",
+        "msg-sami-p2-71",
+        "msg-sami-p2-72",
+        "msg-sami-p2-73",
+        "msg-sami-p2-74",
+        "msg-sami-p2-75",
+        "msg-sami-p2-76",
+        "msg-sami-p2-77",
+        "msg-sami-p2-78",
+        "msg-sami-p2-79",
+        "msg-sami-p2-80",
+        "msg-sami-p2-81",
+        "msg-sami-p2-82",
+        "msg-sami-p2-83",
+        "msg-sami-p2-84",
+        "msg-sami-p2-85",
+        "msg-sami-p2-86",
+        "msg-sami-p2-87",
+        "msg-sami-p2-88",
+        "msg-sami-p2-89",
+        "msg-sami-p2-90",
+        "msg-sami-p2-91",
+        "msg-sami-p2-92",
+        "msg-sami-p2-93",
+        "msg-sami-p2-94",
+        "msg-sami-p2-95",
+        "msg-sami-be-1",
+        "msg-sami-be-2",
+        "msg-sami-be-3",
+        "msg-sami-be-4",
+        "msg-sami-be-5",
+        "msg-sami-be-6",
+        "msg-sami-be-7",
+        "msg-sami-be-8",
+        "msg-sami-be-9",
+        "msg-sami-be-10",
+        "msg-sami-be-11",
+        "msg-sami-be-12",
+        "msg-sami-be-13",
+        "msg-sami-be-14",
+        "msg-sami-be-15",
+        "msg-sami-be-16",
+        "msg-sami-be-17",
+        "msg-sami-be-18",
+        "msg-sami-be-19",
+        "msg-sami-be-20",
+        "msg-sami-be-21",
+        "msg-sami-be-22",
+        "msg-sami-be-23",
+        "msg-sami-be-24",
+        "msg-sami-be-25",
+        "msg-sami-be-26",
+        "msg-sami-be-27",
+        "msg-sami-be-28",
+        "msg-sami-be-29",
+        "msg-sami-be-30",
+        "msg-sami-be-31"
       ]
     }
   ]
