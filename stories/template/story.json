@@ -4739,7 +4739,7 @@
       ]
     },
     {
-      "id": "ev-unlock-branch-entries", "type": "event", "event": "read", "target": "msg-sami-p2-95", "once": true, "actions": [{"type": "unlock", "key": "msg-sami-he-1", "value": true}, {"type": "unlock", "key": "msg-sami-be-1", "value": true}]}, {"id": "ev-choose-he",
+      "id": "ev-unlock-branch-entries", "label": "读完第二段通用线末尾后解锁 HE/BE 分支入口", "type": "event", "event": "read", "target": "msg-sami-p2-95", "once": true, "actions": [{"type": "unlock", "key": "msg-sami-he-1", "value": true}, {"type": "unlock", "key": "msg-sami-be-1", "value": true}]}, {"id": "ev-choose-he",
       "label": "选择“但是我知道答案了”进入 HE 线",
       "type": "event",
       "event": "read",
