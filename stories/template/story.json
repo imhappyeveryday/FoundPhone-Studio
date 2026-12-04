@@ -4163,21 +4163,6 @@
           "key": "visited:safari",
           "op": "eq",
           "value": true
-        },
-        {
-          "key": "read:note-draft-pinned",
-          "op": "eq",
-          "value": true
-        },
-        {
-          "key": "read:note-unforgettable",
-          "op": "eq",
-          "value": true
-        },
-        {
-          "key": "read:photo-nasri-1",
-          "op": "eq",
-          "value": true
         }
       ],
       "actions": [
