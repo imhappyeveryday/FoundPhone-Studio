@@ -4757,8 +4757,8 @@
       "id": "ev-choose-he",
       "label": "选择 HE 线：但是我知道答案了",
       "type": "event",
-      "event": "finish",
-      "target": "choose-he",
+      "event": "read",
+      "target": "msg-sami-he-1",
       "once": true,
       "actions": [
         {
@@ -4807,8 +4807,8 @@
       "id": "ev-choose-be",
       "label": "选择 BE 线：沉默等待",
       "type": "event",
-      "event": "finish",
-      "target": "choose-be",
+      "event": "read",
+      "target": "msg-sami-be-1",
       "once": true,
       "actions": [
         {
@@ -5052,8 +5052,8 @@
           "target": "msg-sami-p2-95"
         },
         {
-          "event": "finish",
-          "target": "choose-he"
+          "event": "read",
+          "target": "msg-sami-he-1"
         },
         {
           "event": "read",
@@ -5279,8 +5279,8 @@
           "target": "msg-sami-p2-95"
         },
         {
-          "event": "finish",
-          "target": "choose-be"
+          "event": "read",
+          "target": "msg-sami-be-1"
         },
         {
           "event": "read",
