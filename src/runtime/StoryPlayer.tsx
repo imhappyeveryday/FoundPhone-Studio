@@ -9,6 +9,13 @@ function StoryPlayer() {
     [error, setError] = useState("");
   useEffect(() => {
     const abort = new AbortController();
+const params = new URLSearchParams(location.search);
+    const inlineWork = (window as { __WORK_DATA__?: unknown }).__WORK_DATA__;
+    const isPreviewOrBlank = params.get("preview") === "test" || params.get("template") === "blank";
+    const loadWork =
+      inlineWork !== undefined && !isPreviewOrBlank
+        ? Promise.resolve(inlineWork)
+        :
     fetch(
       new URLSearchParams(location.search).get("preview") === "test"
         ? "./test-work.json"
@@ -20,7 +27,8 @@ function StoryPlayer() {
       .then((r) => {
         if (!r.ok) throw Error("缺少作品文件，请运行 npm run story:build");
         return r.json();
-      })
+      });
+    loadWork
       .then((x) => {
         const w = validateWork(x);
         document.title =
